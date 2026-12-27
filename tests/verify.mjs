@@ -4,6 +4,7 @@ import {unzipSync} from 'fflate';
 import {bytes,text,json,sha,filename,product,identity,catalog,samples,escapeHtml} from '../scripts/shared.mjs';
 import {Store} from '../src/studio/package.js';
 import {cleanEdition,spec} from '../src/studio/forms.js';
+import {makePrompt,promptTypes} from '../src/studio/prompt-data.js';
 
 const site = 'dist/web/';
 const info = json(site+'index.json');
@@ -15,6 +16,28 @@ assert.equal(info.usage,text('LICENSE'));
 assert(info.usage.includes('商业使用') && info.usage.includes(identity.email));
 assert.deepEqual(info.items.map(x=>x.key),catalog.map(x=>x.key));
 assert.deepEqual([0,1,2,3,4].map(group=>info.items.filter(x=>x.group===group).length),[4,4,4,4,14]);
+assert.equal(promptTypes.length,5);
+for (const m of info.items) assert.equal(promptTypes[m.group].name,m.cat,m.key);
+for (const index of [-1,promptTypes.length]) assert.throws(()=>makePrompt(index),RangeError);
+const custom={topic:'跳岛观星夜',audience:'天文社新成员',style:'水彩剪纸星空',focus:'根据云量选择最佳观测时机'};
+const promptDoc=text('docs/通用提示词.md');
+for (const [i,type] of promptTypes.entries()) {
+  const example=makePrompt(i);
+  assert(promptDoc.includes(example),'请运行 npm run prompts，同步'+type.name+'提示词文档');
+  assert.equal(makePrompt(i,{topic:' ',audience:'',style:' ',focus:''}),example);
+  for (const part of [type.name,type.topic,type.audience,type.style,type.focus,...type.rules,'index.html','离线']) {
+    assert(part && example.includes(part),type.name+' 默认提示词缺少 '+part);
+  }
+  const changed=makePrompt(i,{topic:custom.topic});
+  assert(changed.includes(custom.topic) && changed.includes(type.genericFocus),type.name+' 未联动通用要求');
+  assert(!changed.includes(type.topic) && !changed.includes(type.focus),type.name+' 换主题后仍有原示例');
+  const edited=makePrompt(i,custom);
+  for (const [key,value] of Object.entries(custom)) {
+    assert(edited.includes(value) && !edited.includes(type[key]),type.name+' 未替换 '+key);
+  }
+  assert(web.includes(type.tagline) && offline.includes(type.tagline),type.name+' 提示词未完整打包');
+}
+console.log('通过五类通用提示词、主题切换、自定义字段和双版本打包检查。');
 assert.equal(Object.keys(info.music).length,17);
 assert.equal(web.includes('@@WORDMARK@@'),false);
 for (const token of [escapeHtml(product),escapeHtml(identity.developer),'mailto:'+escapeHtml(identity.email),

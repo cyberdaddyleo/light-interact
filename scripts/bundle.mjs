@@ -1,4 +1,5 @@
 import './build.mjs';
+import {promptTypes,makePrompt} from '../src/studio/prompt-data.js';
 import {zipSync} from 'fflate';
 import {filename,product,bytes,text,json,samples,save,brand,bundle} from './shared.mjs';
 
@@ -8,6 +9,9 @@ files[filename]=bytes('dist/'+filename);
 files['使用许可.txt']=bytes('LICENSE');
 files['先读我.txt']=Buffer.from('\uFEFF'+brand(text('docs/使用说明.txt'),false).replace(/\r?\n/g,'\r\n'));
 for(const f of ['OFL-NotoSansSC.txt','Three-MIT.txt']) files['第三方许可/'+f]=bytes('third-party/'+f);
+for(const [i,type] of promptTypes.entries()) {
+  files['通用提示词/'+type.name+'通用提示词.txt']=Buffer.from('\uFEFF'+makePrompt(i));
+}
 for(const k of samples) {
   const entry=json('works/'+k+'/template.json');
   const title=json('examples/'+k+'.json').edition.title.replace(/[<>:"/\\|?*\x00-\x1F]/g,'');

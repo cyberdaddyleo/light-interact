@@ -88,7 +88,7 @@ function contents() {
 function frame() {
   const icons = text('src/runtime/shell.html').split('<template id="shell">')[1].split('</defs></svg>')[0]
     + text('src/studio/icons.html') + '</defs></svg>';
-  const css = text('src/runtime/page.css')+text('src/studio/site.css')+text('src/studio/identity.css');
+  const css = text('src/runtime/page.css')+text('src/studio/site.css')+text('src/studio/identity.css')+text('src/studio/prompts.css');
   return brand(text('src/studio/site.html')
     .replace('@@SYMBOLS@@',()=>icons).replace('@@SHELF@@',()=>text('src/studio/shelf.html'))
     .replace(/@([a-z]+)@/g,(_,icon)=>'<svg class="ico" aria-hidden="true"><use href="#i-'+icon+'"/></svg>')

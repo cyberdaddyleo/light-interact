@@ -1,0 +1,87 @@
+/* Category actions take one row and leave all four work covers together. */
+.promptTone0{--paper:#fff0d8;--tint:#ffe1af;--accent:#874521;--rim:#f1d5a9}
+.promptTone1{--paper:#dbf5ed;--tint:#bdebdc;--accent:#126354;--rim:#b9e3d3}
+.promptTone2{--paper:#e3f1ff;--tint:#c5e3ff;--accent:#24568b;--rim:#c2dcef}
+.promptTone3{--paper:#eee9fc;--tint:#ddd2fc;--accent:#59438d;--rim:#dcd1ef}
+.promptTone4{--paper:#ffeaeb;--tint:#ffd6dc;--accent:#943953;--rim:#f4cbd0}
+.promptEntry{
+ grid-column:1/-1;width:100%;position:relative;justify-content:flex-start;gap:17px;isolation:isolate;
+ text-align:left;white-space:normal;min-width:0;overflow:hidden;min-height:86px;
+ padding:10px 22px 10px 18px;border:1px solid var(--rim);border-radius:19px;color:var(--accent);
+ background:radial-gradient(ellipse 110px 135px at 48px 110%,var(--tint) 3%,transparent 100%),linear-gradient(105deg,var(--paper),#ffffff68),var(--paper);
+ margin-bottom:-12px;transition:box-shadow .2s,border-color .2s;
+}
+.promptEntry::after{
+ content:"";position:absolute;inset:0 0 0 auto;width:33%;z-index:-1;
+ background:radial-gradient(circle,var(--rim) 1px,transparent 1.5px) 0 0/12px 12px;
+ mask-image:linear-gradient(90deg,transparent,#000 65%);opacity:.85
+}
+.promptArt{display:grid;place-items:center;width:70px;position:relative;flex:none}
+.promptArt .ico,.promptHint .ico{height:57px;width:65px;stroke:none;filter:drop-shadow(0 3px 0 #59311618);transition:transform .23s ease-out}
+.promptArt::before,.promptArt::after{content:"";position:absolute;inset:1px auto auto 0;background:currentColor;width:11px;height:13px;clip-path:polygon(50% 0,65% 37%,100% 50%,65% 64%,50% 100%,36% 64%,0 50%,36% 37%);opacity:.7}
+.promptArt::after{inset:auto -2px 1px auto;transform:scale(.65)}
+.promptName{display:flex;align-items:center;min-width:0;gap:18px}
+.promptName strong{font-size:clamp(17px,1.6vw,20px);letter-spacing:.02em;line-height:1.35;font-weight:800}
+.promptName>span{display:block;font-size:14px;font-weight:500;line-height:1.4;padding-left:18px;border-left:1px solid var(--rim)}
+.promptOpen{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#fffefd;box-shadow:0 2px 0 var(--rim);border:1px solid var(--rim);padding:10px 13px 10px 16px;line-height:1.4;font-size:14px;font-weight:700;border-radius:24px;margin-left:auto;white-space:nowrap}
+.promptOpen .ico:first-child{width:18px;height:18px}
+.promptOpen .ico:last-child{width:15px;height:15px}
+.promptEntry:active{transform:translateY(1px)}
+@media(hover:hover){
+ .promptEntry:hover{border-color:var(--accent);box-shadow:0 5px 10px #52432f0a}
+ .promptEntry:hover .promptArt .ico{transform:translateY(-2px) rotate(5deg)}
+ .promptEntry:hover .promptOpen{background:var(--accent);border-color:var(--accent);color:white}
+}
+#pop.promptWindow{width:920px}
+.promptWindow #popContent{padding:0}
+.promptHint{display:flex;align-items:center;gap:15px;color:var(--accent);background:var(--paper);padding:12px var(--edge);font-size:14px;line-height:1.65}
+.promptHint .ico{width:44px;height:42px}
+.promptHint strong{font-weight:750;margin-right:6px}
+.promptColumns{display:grid;grid-template-columns:0.88fr 1.12fr;gap:var(--edge);padding:20px var(--edge) 22px}
+.promptForm,.promptPreview{display:flex;flex-direction:column;gap:12px;min-width:0}
+.promptCaption{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:25px}
+.promptCaption b{font-size:16px}
+.promptCaption small{font-size:13px;color:#657770;font-variant-numeric:tabular-nums}
+.promptCaption button{min-height:25px}
+.promptField{display:grid;gap:5px;font-size:13px;color:#486459;font-weight:630}
+.promptField input,.promptField textarea,.promptText{width:100%;min-width:0;outline:0;border:1px solid #d3dfd8;border-radius:11px;background:white;color:#16392f;padding:9px 12px;font-size:15px;line-height:1.55;font-weight:480}
+.promptField textarea{resize:vertical;min-height:87px;height:94px}
+.promptField input:focus,.promptField textarea:focus,.promptText:focus{border-color:#1c856c;box-shadow:0 0 0 3px #16927517}
+.promptText{height:0;flex:1;min-height:282px;resize:none;scrollbar-width:thin;line-height:1.8;font-size:14px;padding:13px 15px;background:#f6f9f6;white-space:pre-wrap;user-select:text;-webkit-user-select:text;overflow-wrap:anywhere}
+.promptActions{border-top:1px solid #e4ebe7;padding:15px var(--edge);display:flex;align-items:center;justify-content:space-between;gap:14px;background:white;position:sticky;bottom:0}
+.promptActions p{font-size:13px;color:#596f64;line-height:1.6}
+.promptActions>div{display:flex;gap:10px}
+@media(max-width:890px){
+ .promptEntry{gap:12px;padding:10px 16px}
+ .promptName{flex-direction:column;gap:4px;align-items:flex-start}
+ .promptName>span{border:none;padding:0;font-size:13px}
+}
+@media(max-width:734px){
+ .promptEntry{padding:10px;min-height:76px;gap:10px;margin-bottom:-6px;border-radius:16px}
+ .promptArt{width:51px}.promptArt .ico{width:47px;height:46px}
+ .promptName strong{font-size:16px}
+ .promptName>span{font-size:12px}
+ .promptColumns{display:flex;flex-direction:column;padding:14px 16px 16px}
+ .promptForm,.promptPreview{gap:10px}
+ .promptField input,.promptField textarea{font-size:16px;padding:8px 10px}
+ .promptHint{font-size:13px;line-height:1.5;gap:10px}
+ .promptHint strong{display:block}
+ .promptText{height:260px;min-height:230px;flex:none;font-size:14px}
+ .promptActions{padding:10px 14px max(11px,env(safe-area-inset-bottom));gap:8px;flex-direction:column;align-items:stretch}
+ .promptActions p{font-size:12px}
+ .promptActions button{padding:9px 6px;flex:1;gap:6px;font-size:14px}
+}
+@media(max-width:510px){
+ .promptOpen{height:36px;width:36px;flex:none;padding:0}
+ .promptOpen span,.promptOpen .ico:first-child{display:none}
+ .promptOpen .ico:last-child{width:19px;height:19px}
+ .promptName strong{font-size:clamp(14px,4.15vw,17px)}
+ .promptName>span{font-size:clamp(10.5px,2.9vw,12px)}
+}
+@media(max-width:380px){
+ .promptEntry{gap:8px;padding:8px}.promptArt{width:40px}.promptArt .ico{width:39px;height:40px}
+ .promptOpen{height:30px;width:30px}
+ .promptHint .ico{display:none}
+}
+@media(max-height:520px){.promptActions,.promptWindow#pop>header{position:static}}
+@media(prefers-reduced-motion:reduce){.promptArt .ico{transition:none}}

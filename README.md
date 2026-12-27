@@ -6,9 +6,10 @@
 <p align="center">开发者 <strong>@赛博老爸</strong>　·　商用许可授权 <a href="mailto:cyberdaddyleo@outlook.com">cyberdaddyleo@outlook.com</a></p>
 
 <p align="center">
-  <a href="https://github.com/cyberdaddyleo/light-interact/releases/latest/download/light-interact-studio.zip"><strong>下载离线创作包</strong></a>　·　
-  <a href="https://github.com/cyberdaddyleo/light-interact/releases/latest/download/light-interact-assets.zip">下载独立素材包</a>　·　
-  <a href="docs/作品目录.md">浏览 30 款作品</a>　·　
+  <a href="https://github.com/cyberdaddyleo/light-interact/releases/latest/download/light-interact-studio.zip"><strong>下载离线创作包</strong></a>　·
+  <a href="https://github.com/cyberdaddyleo/light-interact/releases/latest/download/light-interact-assets.zip">下载独立素材包</a>　·
+  <a href="docs/通用提示词.md">复制五类通用提示词</a>　·
+  <a href="docs/作品目录.md">浏览 30 款作品</a>　·
   <a href="LICENSE">使用许可</a>
 </p>
 
@@ -31,7 +32,18 @@
 
 > **只想试玩和改稿，下载离线创作包即可。** GitHub 的 Code → Download ZIP 是项目源码，需自行构建。聊天软件、网盘或压缩包中的文件预览可能无法运行网页脚本。
 
-### 选择导出格式
+## 用通用提示词做一款新作品
+
+在「全部」或某个分类中，**第一款作品上方的彩色横条**就是该类通用提示词。也可以搜索“提示词”，一次查看全部五份。想直接复制，打开[五类通用提示词](docs/通用提示词.md)。
+
+1. 例如点「社交测试通用提示词」，将主题改成“和老同学一起逛夜市，默契有几分”。示例中旅行角色的计分规则会自动换成通用要求。
+2. 写上目标用户、画面风格和你的玩法。例如在「题目与计分」里填“两人轮流答六道夜市选择题，按相同答案的比例计算默契度，最后生成一张夜市搭档卡”。预览随输入实时更新。
+3. 点「复制提示词」，粘贴给能编写网页的 AI 助手。若浏览器限制复制，可手动复制选中的文字或「下载 TXT」。离线包的「通用提示词」文件夹也附有五份原始示例。
+4. 将 AI 返回的文件保存为 `index.html`，在浏览器里打开并检查交互。如果只返回代码，请把代码块内的完整内容保存为 UTF-8 网页。
+
+工作台离线拼好提示词，本身不调用 AI，也不上传输入内容。提示词编辑只在当前页面保留。AI 返回的独立网页无法直接导入为工作台 JSON 草稿或当作小站上传包。要导出小站包，请从工作台内置作品开始改编。
+
+## 选择导出格式
 
 | 想做的事 | 导出内容 |
 |---|---|
@@ -84,7 +96,8 @@ npm test
 | `npm run preview` | 启动已构建的预览版。修改后重新运行构建并刷新浏览器 |
 | `npm run build` | 同时生成本机预览版与可双击的单文件版 |
 | `npm test` | 检查已构建网页内的资源、示例草稿、30 款玩法和导出文件 |
-| `npm run bundle` | 从源码重新构建并生成带说明、示例和第三方许可的离线创作包 |
+| `npm run bundle` | 从源码重新构建并生成带说明、示例、五份 TXT 提示词和第三方许可的离线创作包 |
+| `npm run prompts` | 修改提示词后，同步更新 GitHub 上可复制的 Markdown 文档 |
 | `npm run repack -- duo` | 修改该作品玩法或原生逻辑后使用，需要另装小站 CLI。详见[开发说明](docs/开发说明.md) |
 
 ## 从哪里改

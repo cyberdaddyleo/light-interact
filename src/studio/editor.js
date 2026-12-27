@@ -9,6 +9,7 @@ import {setupBooth,modelsPanel,mediaPanel} from './media.js';
 import {initDrag,designPanel,snapshot,hideDiagram} from './design.js';
 import {draftFile,emit,exportPanel,shoot,help} from './output.js';
 import {populate} from '../runtime/gallery.js';
+import {promptEntry} from './prompts.js';
 const $room=$('#room'),main=$('#shelf'),panel=$('#panel');
 class Studio{
  constructor(){
@@ -23,7 +24,7 @@ class Studio{
  garden(){
   for(const i of $$('.robotMark'))i.src=this.store.url(this.info.robot);
   $('#feature img').src=this.store.url(this.info.hero);
-  populate(this.info.items.map(m=>[m]),index=>this.start(this.info.items[index],false),id=>this.store.url(id),read,write);
+  populate(this.info.items.map(m=>[m]),index=>this.start(this.info.items[index],false),id=>this.store.url(id),read,write,promptEntry);
   $$('.entry').forEach((el,i)=>{
    const m=this.info.items[i];
    const change=btn('改这款','pen',()=>this.start(m,true),'cardEdit','修改'+m.title);
