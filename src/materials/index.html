@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@NAME@@ · 独立素材库</title><meta name="author" content="@@DEVELOPER@@"><link rel="icon" type="image/png" href="07-索引图/开发机器人.png">
+<style>
+:root{font:15px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#153d32;background:#faf8f2;--line:#dce2d8;--tone:#05624e;--grey:#697669}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+main,header,footer{max-width:1230px;width:92%;margin:auto}
+header,.brand,.query,.summary,.info,.nav,.chips,.tags,button,a,footer,dialog header,.row,.links,.extra{display:flex;align-items:center;gap:10px}
+header,footer,.summary,.info,.nav,.row{justify-content:space-between}
+header{padding:24px 0}
+.brand img{width:51px;height:51px;object-fit:contain}
+h1{font-size:25px;font-weight:830;letter-spacing:.04em}
+h2{font-size:23px}h3{font-size:17px}
+p,small,footer{color:var(--grey)}
+input,button,a{font:inherit;color:inherit;outline-offset:3px}
+button,a{border:1px solid transparent;border-radius:12px;cursor:pointer;text-decoration:none;background:none;padding:7px 13px;font-size:14px;font-weight:660;justify-content:center;white-space:nowrap}
+button:hover,a:hover{background:#e6f0e7}
+button:active,a:active{transform:translateY(1px)}
+.query{border:1px solid #d5dbd2;border-radius:25px;padding:9px 14px;background:#fffdfa;color:#69796c}
+.query input{background:transparent;font-size:14px;outline:none;border:none;width:200px}
+.hero{position:relative;isolation:isolate;padding:34px 5%;background:#ffedc5;border-radius:28px;overflow:hidden;min-height:216px;display:flex;flex-direction:column;justify-content:center}
+.hero img{position:absolute;right:0;top:0;height:100%;width:64%;object-fit:cover;object-position:75% 52%;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff0cc 0%,#fff0cc 38%,#fff0cce6 44%,transparent 67%);z-index:-1;box-shadow:inset 0 0 0 1px #81572b13;border-radius:inherit}
+.hero small{font-size:14px;letter-spacing:.13em;font-weight:760;color:#925226}
+.hero strong{font-size:clamp(29px,3.4vw,49px);line-height:1.25;margin:9px 0 10px;letter-spacing:.02em}
+.hero p{font-size:16px;color:#615838;font-weight:530}
+.nav{margin:24px 0;flex-wrap:wrap}
+.chips,.tags{flex-wrap:wrap;gap:6px}
+.nav button{border-radius:24px;padding:10px 18px;font-size:15px;gap:8px}
+.nav button i{font-size:12px;font-style:normal;opacity:.8}
+.nav button[aria-pressed=true],.primary{background:var(--tone);color:white}
+.nav .tags button{font-size:13px;padding:7px 11px}
+.primary:hover{background:#08775b}
+.grid{display:grid;gap:24px 20px;grid-template-columns:repeat(4,minmax(0,1fr));padding-bottom:24px}
+.card{display:flex;flex-direction:column;gap:9px;align-items:stretch;text-align:left;min-width:0}
+.art{display:block;position:relative;overflow:hidden;aspect-ratio:5/3;border-radius:18px;background:#f3eedf;padding:0;border:1px solid #16281a0e}
+.art img{object-fit:cover;width:100%;height:100%;display:block;transition:transform .35s}
+.art:hover img{transform:scale(1.04)}
+.card .info{gap:5px}.card .info b{font-size:16px;font-weight:740;line-height:1.4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.number{position:absolute;left:10px;top:10px;border-radius:10px;padding:1px 10px;background:#fffdf2ed;font-size:13px;font-weight:710;font-variant-numeric:tabular-nums;color:#2d4f40}
+.card small{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.plain{border-color:#c7d7cb;color:#215543;background:#fffcf6}
+.card .links>*{padding:7px 8px;flex:1;font-size:13px;border-radius:10px}
+.links{flex-wrap:wrap;gap:8px}
+.summary{margin:18px 0;gap:18px}
+.summary p{font-size:14px}
+.playlist{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-bottom:28px}
+.row,.fontDemo{background:white;border:1px solid #e1e4d9;border-radius:17px;padding:16px 19px}
+.row strong{font-size:17px}.row p{font-size:13px}
+.row audio{width:45%;height:38px}
+.row span:first-child{flex:1}
+.fontDemo{padding:27px}.fontDemo p{font-size:15px;margin:16px 0;max-width:700px}
+.fontDemo h3{font-weight:600;font-family:Flowerhouse,"PingFang SC",sans-serif;font-size:clamp(25px,3.5vw,52px)}
+dialog{border:0;box-shadow:0 12px 65px #19281e36;max-width:min(1060px,94vw);width:100%;max-height:90vh;max-height:90dvh;overflow:auto;background:#fdfbf4;padding:0 25px 25px;border-radius:23px;color:inherit}
+dialog::backdrop{background:#132e29ad;backdrop-filter:blur(6px)}
+dialog header{position:sticky;top:0;background:#fdfbf4;z-index:3;padding:18px 0;width:100%;margin-bottom:8px}
+dialog h2{font-size:21px}
+dialog .grid{padding:0;gap:18px;grid-template-columns:repeat(4,minmax(0,1fr))}
+dialog .art,.models .art{background:conic-gradient(#f1ecdf 0 25%,#fffdf8 0 50%,#f1ecdf 0 75%,#fffdf8 0) 0 0/20px 20px;aspect-ratio:4/3}
+dialog .art img,.models .art img{object-fit:contain}
+.covers{grid-template-columns:repeat(5,minmax(0,1fr))}
+.covers .art{aspect-ratio:9/16}
+.covers .info b{font-size:15px}
+.extra{margin-bottom:22px;flex-wrap:wrap}
+.extra .links{margin-left:auto}
+.focus{display:block;max-width:100%;max-height:67vh;object-fit:contain;margin:0 auto 18px;border-radius:12px}
+.center{display:flex;gap:12px;justify-content:center}
+.center a,.center button{min-width:128px}
+footer{margin-top:26px;padding:23px 0 34px;border-top:1px solid var(--line);font-size:13px}
+.empty{padding:45px 12px;text-align:center;background:#f3efe4;border-radius:16px}
+[hidden]{display:none!important}
+@media(max-width:1020px){.grid,dialog .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.playlist{grid-template-columns:1fr}.nav button{padding:9px 13px}.hero{min-height:190px}}
+@media(max-width:720px){
+ .hero{min-height:150px;padding:22px 5%;border-radius:18px}.hero strong{font-size:25px}.hero p{font-size:13px;max-width:50%}.hero img{width:71%}.hero small{font-size:12px}
+ .grid,dialog .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}
+ header{padding:14px 0}.brand{gap:4px}.brand img{width:35px;height:35px}h1{font-size:19px}h2{font-size:19px}
+ .query{padding:6px 10px;gap:6px}.query input{width:110px;font-size:13px}
+ .nav{gap:8px;margin:16px 0}.nav .chips{gap:4px}.nav button{padding:7px 10px;font-size:13.5px}
+ .nav .tags button{padding:6px 9px}
+ .row{flex-wrap:wrap;gap:12px}.row audio{width:100%;order:3}
+ .summary{align-items:flex-start;flex-direction:column;gap:3px}.summary p{font-size:13px}
+ .card .links>*{font-size:12px;padding:6px}.card .info b{font-size:14px}.card small{font-size:11px}
+ .art{border-radius:13px}.number{font-size:11px;padding:1px 8px;top:7px;left:8px}
+ dialog{padding:0 14px 19px}dialog header{padding:12px 0;gap:6px}dialog h2{font-size:17px}
+ .extra .links{margin-left:0}.extra .links a{padding:7px 10px;font-size:13px}
+ footer{flex-direction:column;align-items:start;gap:4px}
+}
+@font-face{font-family:Flowerhouse;src:url("06-字体/FlowerhouseHei-Medium.ttf") format("truetype");font-display:swap}
+dialog .compactGrid{max-width:870px;margin:auto;justify-content:center}
+dialog .compactGrid.n1{max-width:530px;grid-template-columns:minmax(0,1fr)}
+dialog .compactGrid.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+dialog .compactGrid.n1 .art{aspect-ratio:auto;height:min(48vh,425px)}
+@media(min-width:721px){dialog .compactGrid.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+footer a{font-size:inherit;color:#096252;padding:0;display:inline;user-select:text}
+footer a:hover{text-decoration:underline}
+footer{flex-wrap:wrap}
+.wordmark{display:flex;gap:.18em;align-items:baseline}
+.brandname{color:#112f49}.brandname sup{font:700 .51em/1 Arial,sans-serif;display:inline-block;vertical-align:top;position:relative;top:.32em;margin-left:.075em;color:#1858a2}
+.productname{font-size:.93em;color:#154b40}
+@media(max-width:540px){header .wordmark{flex-direction:column;gap:3px;line-height:1.1}.productname{font-size:13px}.brand img{height:42px;width:42px}.query input{width:100px}footer{font-size:12px}}
+@media(max-width:360px){.query input{width:87px}footer span:nth-child(2){display:grid}}
+</style></head>
+<body>
+<header><div class="brand"><img src="07-索引图/开发机器人.png" alt=""><h1>@@WORDMARK@@</h1></div>
+<label class="query"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input id="query" type="search" placeholder="搜索素材" title="可搜索作品名、文件名或角色名" aria-label="搜索素材"></label></header>
+<main><section class="hero"><img src="07-索引图/花房.jpg" alt=""><small>30 款互动作品</small><strong>创作素材库</strong><p>按作品找插图，按用途挑配乐和模型。</p></section>
+<div class="nav"><nav class="chips" aria-label="素材类型"></nav><nav class="tags" aria-label="作品分类"></nav></div>
+<section id="items"></section></main>
+<footer><span>开发者 <b>@@DEVELOPER@@</b></span><span>商用许可授权 <a href="mailto:@@EMAIL@@">@@EMAIL@@</a></span><span>非商业自用免费，<a href="使用许可.txt" target="_blank" rel="noopener">商用须先获授权</a></span></footer>
+<dialog id="viewer" aria-labelledby="viewerTitle"><header><h2 id="viewerTitle"></h2><button class="plain" id="close">关闭</button></header><div id="view"></div></dialog>
+<script id="manifest" type="application/json">@@DATA@@</script><script>
+@@JS@@
+</script></body></html>

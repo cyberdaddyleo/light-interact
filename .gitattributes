@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.mp3 binary
+*.jpg binary
+*.png binary
+*.glb binary
+*.bin binary
+*.ttf binary
+# Preserve the exact bytes of precompiled runtime chunks.
+native-cache/** -text

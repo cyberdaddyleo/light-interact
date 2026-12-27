@@ -1,0 +1,62 @@
+{
+  "key": "trip",
+  "title": "旅行分账单",
+  "cat": "实用工具",
+  "music": "calm",
+  "intro": "多个人轮流垫钱，散团时算清每笔怎么分、谁转给谁。",
+  "group": 1,
+  "id": "05",
+  "chip": "多人均摊",
+  "desc": "2 至 6 人",
+  "find": "aa 结算 账单 分钱 旅游",
+  "base": {
+    "format": "huafang/1",
+    "key": "trip",
+    "title": "旅行分账单",
+    "intro": "多个人轮流垫钱，散团时算清每笔怎么分、谁转给谁。",
+    "action": "查看分账方案  ›",
+    "palette": [
+      "#103e41",
+      "#006c6c",
+      "#d34c23",
+      "#fffaf0",
+      "#095e67"
+    ],
+    "profile": {
+      "demo": [
+        36000,
+        16550,
+        8280,
+        0,
+        0,
+        0
+      ],
+      "people": [
+        "小青",
+        "阿橘",
+        "小蓝",
+        "阿禾",
+        "桃桃",
+        "小紫"
+      ],
+      "size": 3
+    },
+    "bgm": "calm",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~¥·×’”…‹›−、。《》「」一三不与个中主了人付任优伙会伴伸低体余使例依侧保修偏元先免全共其决准减几出分切到制前加动单原去及发取变叠另可各合同后员命和哪啦图圆在地场均型垫填增多失好始子字安定实宽对将小少尽屏已帧幅幕平序应度廓延建开张当录心恰情意成所折择指按换掉排接推摊收改放数整文新方旅日明是显景有本机材构查标格桃案桌橘次正此段每比没流海消混清渐游满点片用画留白的直相看确示禾移空端笔等算精素紫约细终经结绘给缘缩背能至色花英荐落蓝行裁要见角计让记试详谁调象败账起转轮载边还进选透避部配里重金钱阿际除集零青面顺额首高！，：；？",
+  "images": {
+    "postcard": "assets/tripheader.jpg",
+    "bag0": "assets/cases-case00.png",
+    "bag1": "assets/cases-case01.png",
+    "bag2": "assets/cases-case02.png",
+    "bag3": "assets/cases-case03.png",
+    "bag4": "assets/cases-case04.png",
+    "bag5": "assets/cases-case05.png"
+  }
+}

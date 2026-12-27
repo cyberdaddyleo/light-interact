@@ -1,0 +1,229 @@
+{
+  "key": "sushi",
+  "title": "猫咪寿司屋",
+  "cat": "娱乐互动",
+  "music": "izakaya",
+  "intro": "穿好围裙，在海边小店给猫咪客人捏寿司。",
+  "group": 0,
+  "id": "02",
+  "chip": "餐厅经营",
+  "desc": "15 笔订单",
+  "find": "日料 寿司 萌宠 小猫 老板 模拟经营",
+  "base": {
+    "format": "huafang/1",
+    "key": "sushi",
+    "title": "猫咪寿司屋",
+    "intro": "穿好围裙，在海边小店给猫咪客人捏寿司。",
+    "action": "开门营业",
+    "palette": [
+      "#a2211c",
+      "#55271b",
+      "#fff3d4",
+      "#ffc15c",
+      "#13594f"
+    ],
+    "profile": {
+      "dishes": [
+        "三文鱼",
+        "玉子烧",
+        "鱼籽军舰",
+        "蔬菜卷",
+        "金枪鱼",
+        "甜虾"
+      ],
+      "price": [
+        12,
+        8,
+        16,
+        8,
+        14,
+        12
+      ],
+      "names": [
+        "橘子",
+        "小花",
+        "小柑",
+        "棉糖",
+        "博士",
+        "星仔"
+      ],
+      "orders": [
+        [
+          [
+            0,
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          [
+            2,
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            1,
+            [
+              4,
+              2,
+              3
+            ]
+          ],
+          [
+            3,
+            [
+              1,
+              5,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            4,
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            1,
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            3,
+            [
+              3,
+              4,
+              2
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              2,
+              5,
+              2
+            ]
+          ],
+          [
+            0,
+            [
+              1,
+              3,
+              4,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            5,
+            [
+              5,
+              4,
+              2,
+              0
+            ]
+          ],
+          [
+            0,
+            [
+              3,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            3,
+            [
+              0,
+              5,
+              3,
+              2
+            ]
+          ],
+          [
+            4,
+            [
+              1,
+              2,
+              4,
+              0
+            ]
+          ],
+          [
+            1,
+            [
+              2,
+              2,
+              5,
+              4
+            ]
+          ],
+          [
+            2,
+            [
+              3,
+              0,
+              1,
+              2
+            ]
+          ]
+        ]
+      ],
+      "perks": [
+        [
+          "招财铃",
+          "每单多收 4 枚喵币"
+        ],
+        [
+          "新鲜直送",
+          "每份三文鱼或甜虾加 4 币"
+        ],
+        [
+          "安心券",
+          "每单第一次点错仍算完美"
+        ]
+      ]
+    },
+    "bgm": "izakaya",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~·×’”…、。《》「」一三下与业中主今仍从仔价任份优会伸位低体使侧偏先免全共再军决准切到制券加动升单博卷历原及变叠可史右号司合同后命和哪喵图圆在地场型填士多天失好始子字安完定实家宽对寿将小屏左已币市帧幅幕店度廓延建开心总情意成或所打折招指按换掉排接推收放效文新方日时明星是晚景最有朝本机材来构枚枪柑标格桌棉橘次正此段每比流海混渐港满灯点烊烧片玉甜生用画留的直看票移空端第等算籽糖素累级终绘继续编缘缩置美背至舰色花英荐菜营落蔬虾行裁要角计订让评试详象财败账赞轮载边连送选透避配里重金铃铺错门际集面项风首高鱼鲜！，：；？",
+  "images": {
+    "bg": "assets/sushibg.jpg",
+    "logo": "assets/shoplogo.png",
+    "token": "assets/elements-token.png",
+    "star": "assets/elements-star.png",
+    "paw": "assets/elements-paw.png",
+    "dish0": "assets/sushi-dish00.png",
+    "dish1": "assets/sushi-dish01.png",
+    "dish2": "assets/sushi-dish02.png",
+    "dish3": "assets/sushi-dish03.png",
+    "dish4": "assets/sushi-dish04.png",
+    "dish5": "assets/sushi-dish05.png",
+    "dish6": "assets/sushi-dish06.png",
+    "guest0": "assets/sushi-guest00.png",
+    "guest1": "assets/sushi-guest01.png",
+    "guest2": "assets/sushi-guest02.png",
+    "guest3": "assets/sushi-guest03.png",
+    "guest4": "assets/sushi-guest04.png",
+    "guest5": "assets/sushi-guest05.png"
+  }
+}

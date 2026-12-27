@@ -1,0 +1,150 @@
+/* The mark is a separate image so the product name remains accessible, searchable text. */
+#shelf .mast{padding-block:16px 14px}
+.mast h1>button{border-radius:12px;gap:10px;color:inherit;line-height:1.2}
+.wordmark{display:inline-flex;align-items:baseline;white-space:nowrap;line-height:1.18;gap:.18em;letter-spacing:.012em}
+.brandname{color:#112f49;font-weight:900}
+.brandname sup{font:700 .51em/1 Arial,sans-serif;vertical-align:top;display:inline-block;position:relative;top:.12em;margin-left:.075em;color:#1858a2}
+.productname{color:#154b40;font-weight:760;font-size:.93em}
+.robotMark{display:block;flex:none;width:54px;height:54px;object-fit:contain;filter:drop-shadow(0 2px 2px #0a29471c)}
+.mast h1>button:hover .brandname{color:#154f84}
+.mast .navlinks button{min-height:35px}
+#aboutLink .ico{width:18px;height:18px}
+.viewEdit #homeLogo{border-radius:12px;flex-shrink:0;line-height:1.2}
+.viewEdit #homeLogo .robotMark{width:46px;height:46px}
+.viewEdit #projectName{min-width:0;flex:1;max-width:none;position:static;transform:none}
+.viewEdit #projectName b{flex:0 1 auto}
+.viewEdit #operations,.viewEdit #toHome{flex:none}
+#shelf .studioFooter{display:flex;justify-content:flex-start;align-items:center;gap:24px;margin-top:44px;padding:24px 0 35px;color:#566b61;line-height:1.75;font-size:14px}
+#shelf .studioFooter .ico{width:18px;height:18px;stroke-width:1.8;color:#34645a}
+#shelf .studioFooter button,#shelf .studioFooter a{font-size:inherit;margin:0;min-height:32px;border-radius:5px}
+#shelf .studioFooter .developer{display:flex;color:inherit;font-weight:500;gap:8px}
+#shelf .studioFooter strong{font-weight:720;color:#173f34}
+.licenseContact{display:inline-flex;align-items:center;gap:9px}
+#shelf .studioFooter a,.contactEmail{color:#00614e;font-weight:640;user-select:text;-webkit-user-select:text;overflow-wrap:anywhere}
+#shelf .studioFooter .moreAbout{margin-left:auto;gap:3px}
+#shelf .studioFooter .moreAbout .ico{width:15px}
+#shelf .studioFooter .developer:hover strong,#shelf .studioFooter a:hover,.contactEmail:hover,#shelf .studioFooter .moreAbout:hover{text-decoration:underline;text-underline-offset:4px}
+#pop.aboutWindow{width:516px}
+.aboutBody{display:flex;gap:16px;flex-direction:column}
+.identityHero{position:relative;display:flex;align-items:center;justify-content:space-between;gap:4px;overflow:hidden;isolation:isolate;background:linear-gradient(113deg,#ecf5ff 0%,#f3f8ff 46%,#d2e7f9 100%);border-radius:17px;box-shadow:inset 0 0 0 1px #16468c13;padding:16px 16px 14px 23px}
+.identityHero:before{position:absolute;inset:0;background:radial-gradient(#69b4e7 1px,transparent 1.3px) 0 0/13px 13px;mask-image:linear-gradient(to right,transparent 35%,#000 90%);opacity:.52;content:"";z-index:-1}
+.identityHero img{order:2;object-fit:contain;display:block;width:29%;height:auto;aspect-ratio:1;filter:drop-shadow(0 5px 6px #13375424)}
+.identityHero strong{font-size:21px;color:#112f49;line-height:1.4;letter-spacing:.007em}
+.identityHero p{font-size:14px;color:#455e78;font-weight:550;margin-top:8px}
+.credits,.credits dd,.credits dt{margin:0}
+.credits .creditRow{display:flex;gap:9px;align-items:center;justify-content:space-between;min-width:0;padding:15px 2px}
+.creditRow+.creditRow{border-top:1px solid #dfe8e0}
+.creditRow dt{display:flex;align-items:center;gap:8px;color:#546961;white-space:nowrap;font-weight:550;font-size:15px}
+.creditRow dd{color:var(--deep);font-weight:720;font-size:16px;min-width:0}
+.creditRow dt .ico{height:19px;width:19px;stroke-width:1.8}
+.usageTerms{background:#f2f7f4;border:1px solid #dae8e0;border-radius:12px;margin:-5px 0 0}
+.usageTerms summary{padding:12px 14px;color:#23594a;cursor:pointer;font-size:14px;line-height:1.55;font-weight:630}
+.usageTerms>div{margin:0 13px 12px;max-height:min(220px,32vh);overflow:auto;white-space:pre-line;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text;color:#345b51;font-size:13.5px;line-height:1.75;text-align:left}
+@media(max-width:445px){.usageTerms summary{padding:10px;font-size:12.5px}}
+.creditActions{display:flex;gap:12px}
+.creditActions>*{flex:1}
+.contactEmail{display:inline;line-height:1.5;text-align:left;font-size:15px}
+@media(max-width:1230px){
+ #shelf .mast h1{font-size:21px}
+ .mast h1>button{gap:7px}.mast .robotMark{width:48px;height:48px}
+ .mast .navlinks{padding-left:15px;gap:15px}
+ .mast .navlinks button{font-size:13.5px;gap:5px}
+ .mast .navlinks .ico{width:17px;height:17px}
+ .viewEdit #homeLogo .robotMark{width:42px;height:42px}
+ #shelf .studioFooter{font-size:13.5px;gap:18px}
+}
+@media(max-width:1115px){
+ .mast .navlinks #importLink{display:none}
+ #shelf .mast{gap:13px}
+ #shelf .mast h1{font-size:20px}
+ .mast .navlinks{gap:13px}
+ .mast .lookup{padding-inline:10px;gap:6px}
+ .mast .lookup input{width:100px}
+ .mast .chip{padding:7px 10px;gap:6px}
+ .viewEdit #homeLogo{font-size:18px}
+}
+@media(max-width:980px){
+ .viewEdit #toolbar #homeLogo{font-size:17px;gap:6px}
+ .viewEdit #homeLogo .robotMark{width:40px;height:40px}
+ .viewEdit #toolbar #projectName{font-size:17px;gap:5px}
+ #shelf .mast{gap:10px}
+ #shelf .mast h1{font-size:19px}
+ .mast .navlinks{padding-left:0;gap:12px}
+ .mast .robotMark{width:43px;height:43px}
+ .mast .navlinks button{font-size:13px}
+ #shelf .studioFooter{font-size:13px;gap:13px}
+}
+@media(min-width:735px) and (max-width:910px){
+ .mast .navlinks #aboutLink .ico{display:none}
+ .mast .navlinks{gap:10px}
+ .mast .lookup input{width:90px}
+ .mast .lookup input::placeholder{font-size:12px}
+ #shelf .mast h1{font-size:18px}
+ .viewEdit #toolbar #homeLogo .wordmark,#shelf .mast h1 .wordmark{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+ .viewEdit #toolbar #homeLogo .productname,#shelf .mast h1 .productname{font-size:13px;line-height:1.05;letter-spacing:.055em}
+ .viewEdit #toolbar #homeLogo .robotMark{width:40px;height:40px}
+}
+@media(max-width:734px){
+ #shelf .mast{padding:12px 0;gap:8px 9px}
+ .mast .navlinks{gap:10px}
+ .mast .lookup input{width:100%}
+ #shelf .mast h1{font-size:18px}
+ .mast h1>button{gap:6px}
+ #shelf .mast .navlinks button{font-size:13px;gap:4px}
+ .mast .navlinks #importLink{display:none}
+ .viewEdit #toolbar #homeLogo{display:flex;gap:0}
+ .viewEdit #toolbar #homeLogo .wordmark{display:none}
+ .viewEdit #toolbar #homeLogo .robotMark{width:35px;height:35px}
+ .viewEdit #toolbar #toHome{border:none;gap:4px;padding:0}
+ .viewEdit #toolbar #toHome span{display:none}
+ .viewEdit #toolbar #projectName{font-size:15.5px;padding:4px;max-width:none}
+ #shelf .studioFooter{flex-direction:column;align-items:center;margin-top:28px;gap:6px;padding:15px 0 26px}
+ #shelf .studioFooter .moreAbout{margin:0}
+ #shelf .studioFooter button,#shelf .studioFooter a{min-height:29px}
+ .licenseContact{gap:6px}
+}
+@media(max-width:545px){
+ #shelf .mast h1 .wordmark{display:flex;flex-direction:column;gap:3px;align-items:flex-start}
+ #shelf .mast h1 .productname{font-size:13px;letter-spacing:.06em;line-height:1.1}
+ .mast .robotMark{width:44px;height:44px}
+ .mast .navlinks #aboutLink .ico{display:none}
+ #shelf .mast .navlinks{gap:11px}
+ #shelf .mast .navlinks button{font-size:12.5px}
+ .mast .navlinks button .ico{width:15px;height:15px}
+ .identityHero{padding:13px 13px 13px 16px}
+ .identityHero strong{font-size:clamp(14.5px,4.2vw,20px)}
+ .identityHero p{font-size:12.5px;margin-top:5px}
+ .identityHero img{width:26%}
+ .creditRow dd{font-size:15px}.creditRow dt{font-size:14px}
+ .creditRow.addressRow{flex-direction:column;align-items:flex-start}
+ .creditRow.addressRow dd{padding-left:27px}
+ .contactEmail{font-size:14.5px}
+ .creditActions .btn{padding:8px 10px}
+ .aboutBody{gap:10px}
+}
+@media(max-width:445px){
+ #shelf .mast .navlinks{gap:10px}
+ #shelf .navlinks #draftCount{min-width:16px;height:17px;line-height:17px;padding:0 3px;font-size:10px}
+ #shelf .mast .navlinks .ico{display:none}
+ .viewEdit #toolbar{gap:6px;padding-inline:9px}
+ .viewEdit #toolbar #homeLogo .robotMark{width:30px;height:30px}
+ .viewEdit #toolbar #toHome .ico{width:18px}
+ #shelf .studioFooter a{font-size:12.5px}
+}
+@media(max-width:369px){
+ #shelf .mast h1{font-size:16px}
+ #shelf .mast h1 .productname{font-size:11.5px}
+ .mast .robotMark{width:37px;height:37px}
+ #shelf .mast .navlinks{gap:8px}
+ #shelf .mast .navlinks button{font-size:11px}
+ #shelf .studioFooter .licenseContact{flex-direction:column;gap:0}
+ #shelf .studioFooter .licenseContact .ico{display:none}
+ .creditRow.addressRow dd{padding-left:0}
+ .contactEmail{font-size:13px}
+ .identityHero p{font-size:11.5px}
+ .identityHero img{width:23%}
+ .viewEdit #toolbar{padding-inline:7px;gap:4px}
+ .viewEdit #toolbar #homeLogo .robotMark{width:28px;height:28px}
+ .viewEdit #toolbar #projectName{font-size:14px;gap:3px;padding-inline:1px}
+ .viewEdit #toolbar #operations{gap:5px}
+}

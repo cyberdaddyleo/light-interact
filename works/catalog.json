@@ -1,0 +1,435 @@
+[
+  {
+    "key": "link",
+    "labels": 5,
+    "effects": [
+      "bad",
+      "flowers",
+      "good",
+      "kitten",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": true,
+    "lazy": true
+  },
+  {
+    "key": "sushi",
+    "labels": 15,
+    "effects": [
+      "bad",
+      "bell",
+      "good",
+      "kitten",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "bloom",
+    "labels": 7,
+    "effects": [
+      "bad",
+      "flowers",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "pet",
+    "labels": 12,
+    "effects": [
+      "bad",
+      "chime",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": true,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "trip",
+    "labels": 15,
+    "effects": [
+      "bad",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "tile",
+    "labels": 20,
+    "effects": [
+      "bad",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "recipe",
+    "labels": 13,
+    "effects": [
+      "bad",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "wear",
+    "labels": 13,
+    "effects": [
+      "bad",
+      "camera",
+      "good",
+      "snap",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "light",
+    "labels": 12,
+    "effects": [
+      "bad",
+      "chime",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "fraction",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "words",
+    "labels": 9,
+    "effects": [
+      "bad",
+      "flowers",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "moon",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "chime",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "train",
+    "labels": 12,
+    "effects": [
+      "bad",
+      "good",
+      "phone",
+      "tap",
+      "whizz",
+      "win"
+    ],
+    "lower": true,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "case",
+    "labels": 9,
+    "effects": [
+      "bad",
+      "good",
+      "stamp",
+      "tap",
+      "whizz",
+      "win"
+    ],
+    "lower": true,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "orbit",
+    "labels": 14,
+    "effects": [
+      "bad",
+      "comm",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": true,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "lantern",
+    "labels": 8,
+    "effects": [
+      "bad",
+      "bell",
+      "gong",
+      "good",
+      "tap",
+      "whizz",
+      "win"
+    ],
+    "lower": true,
+    "score": true,
+    "lazy": false
+  },
+  {
+    "key": "island",
+    "labels": 9,
+    "effects": [
+      "bad",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "duo",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "camera",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "crew",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "good",
+      "shimmer",
+      "stamp",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "color",
+    "labels": 6,
+    "effects": [
+      "bad",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "travel",
+    "labels": 13,
+    "effects": [
+      "bad",
+      "good",
+      "shimmer",
+      "stamp",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "animal",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "power",
+    "labels": 11,
+    "effects": [
+      "bad",
+      "chime",
+      "gavel",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "date",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "camera",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "film",
+    "labels": 11,
+    "effects": [
+      "bad",
+      "camera",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "time",
+    "labels": 25,
+    "effects": [
+      "bad",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "dessert",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "friends",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "camera",
+      "good",
+      "shimmer",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "career",
+    "labels": 14,
+    "effects": [
+      "bad",
+      "good",
+      "shimmer",
+      "stamp",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  },
+  {
+    "key": "lens",
+    "labels": 10,
+    "effects": [
+      "bad",
+      "camera",
+      "filmstock",
+      "good",
+      "tap",
+      "win"
+    ],
+    "lower": false,
+    "score": false,
+    "lazy": false
+  }
+]

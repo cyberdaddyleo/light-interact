@@ -1,0 +1,55 @@
+{
+ "format": "huafang-studio/1",
+ "key": "trip",
+ "edition": {
+  "format": "huafang/1",
+  "key": "trip",
+  "title": "海边野餐账单",
+  "intro": "车费、野餐篮和冰西瓜各有人付。六个人的野餐，最后怎么分账？",
+  "action": "看看谁该转给谁",
+  "palette": [
+   "#103e41",
+   "#006c6c",
+   "#d34c23",
+   "#fffaf0",
+   "#095e67"
+  ],
+  "profile": {
+   "demo": [
+    12600,
+    20550,
+    2280,
+    4200,
+    0,
+    0
+   ],
+   "people": [
+    "阿棠",
+    "小麦",
+    "荔枝",
+    "九九",
+    "阿远",
+    "桃子"
+   ],
+   "size": 6
+  },
+  "bgm": "lagoon",
+  "volume": 15,
+  "effects": 63,
+  "layers": {
+   "t14": {
+    "x": 0,
+    "y": 0,
+    "zoom": 100,
+    "alpha": 100,
+    "hidden": false,
+    "original": "可调整示例金额，进去后能改人数",
+    "copy": "先看三人，结算时可看六人明细"
+   }
+  },
+  "hits": {},
+  "sticker": null,
+  "logoFile": false
+ },
+ "media": {}
+}

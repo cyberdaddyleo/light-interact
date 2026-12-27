@@ -1,0 +1,16 @@
+{
+  "appid": "testappId",
+  "projectname": "光线实验室",
+  "compileType": "game",
+  "setting": {
+    "urlCheck": false,
+    "es6": false,
+    "minified": false,
+    "postcss": false
+  },
+  "xBusinessConfig": {
+    "customDetailEntryButton": {
+      "enabled": true
+    }
+  }
+}

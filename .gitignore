@@ -1,0 +1,16 @@
+# Local dependencies, compiled pages and temporary build files
+node_modules/
+dist/
+.build/
+*.tmp
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+.douyin-interact-bridge-cli/
+__pycache__/
+*.pyc

@@ -1,0 +1,97 @@
+{
+  "key": "pet",
+  "title": "云朵饲养员",
+  "cat": "娱乐互动",
+  "music": "cloud",
+  "intro": "在星光下孵化一颗云朵蛋，收集不同的成长模样。",
+  "group": 0,
+  "id": "04",
+  "chip": "电子宠物",
+  "desc": "4 种成长形态",
+  "find": "孵化 萌宠 喂食 云朵 养成",
+  "base": {
+    "format": "huafang/1",
+    "key": "pet",
+    "title": "云朵饲养员",
+    "intro": "在星光下孵化一颗云朵蛋，收集不同的成长模样。",
+    "action": "陪伴六天",
+    "palette": [
+      "#ffdf93",
+      "#492a64",
+      "#fff7dc",
+      "#fee0f0"
+    ],
+    "profile": {
+      "wishes": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "asks": [
+        "想尝一颗草莓味的糖",
+        "想追着小行星跑一圈",
+        "可以给我讲个晚安故事吗"
+      ],
+      "reactions": [
+        "甜到耳朵尖了！",
+        "刚才那颗星星跑得好快！",
+        "做个会发光的梦……"
+      ],
+      "kinds": [
+        [
+          "莓糖绒兔",
+          "耳尖的糖霜，是分给你的那一块。",
+          "喂糖的次数最多"
+        ],
+        [
+          "薄荷飞犬",
+          "只要你一招手，它就飞过来。",
+          "玩球的次数最多"
+        ],
+        [
+          "月光梦蝶",
+          "路灯亮起，它就把好梦送到床头。",
+          "哄睡的次数最多"
+        ],
+        [
+          "极光独角兽",
+          "它的角里，藏着你陪它的六个夜晚。",
+          "三件事各做两次"
+        ]
+      ],
+      "actions": [
+        "喂糖",
+        "玩球",
+        "哄睡"
+      ]
+    },
+    "bgm": "cloud",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~×’”…、。《》「」一三与两个中主习了事云亮以件任优会伴伸低体你使侧偏做先光免兔全六共养兽再决准分切刚到制力加动原及发变叠另只可各同后吗味命和哄响哪啦喂回图圆圈在地场块型填多夜大天失头好始子字它安定实宽对将小尖尝就尾屏已巴帧幅幕床应度廓延建形影得心快态情惯想意愿成我所手才把折招择指按换掉排接推放故数文新日明星是晚景最月有未本朵机材来极构查标格桌梦次正此段每比活流混渐满灯点片犬独玩现球甜用画留的直相看着睡种移空端第等糖素终绒绘给继续缘缩美翅耳背膀至色英草荐荷莓落薄藏蜜蝶行裁要见角计让记讲试详象败起跑路轮载边过近追送选透遇避那里重量鉴长际陪集霜面颗飞首高！，：；？",
+  "images": {
+    "bg": "assets/petbg.jpg",
+    "logo": "assets/petlogo.png",
+    "p0": "assets/dream-dream00.png",
+    "p1": "assets/dream-dream01.png",
+    "p2": "assets/dream-dream02.png",
+    "p3": "assets/dream-dream03.png",
+    "p4": "assets/dream-dream04.png",
+    "p5": "assets/dream-dream05.png",
+    "p6": "assets/dream-dream06.png",
+    "p7": "assets/dream-dream07.png",
+    "p8": "assets/dream-dream08.png",
+    "p9": "assets/dream-dream09.png",
+    "p10": "assets/dream-dream10.png",
+    "star": "assets/elements-star.png",
+    "heart": "assets/elements-heart.png"
+  }
+}

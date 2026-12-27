@@ -1,0 +1,142 @@
+{
+  "key": "bloom",
+  "title": "一片花开",
+  "cat": "娱乐互动",
+  "music": "air",
+  "intro": "找到连成片的鲜花，把花束送到林间小屋。",
+  "group": 0,
+  "id": "03",
+  "chip": "连片消除",
+  "desc": "8 座花园",
+  "find": "小蜜蜂 收花 消消乐 解压 鲜花",
+  "base": {
+    "format": "huafang/1",
+    "key": "bloom",
+    "title": "一片花开",
+    "intro": "找到连成片的鲜花，把花束送到林间小屋。",
+    "action": "走进花田",
+    "palette": [
+      "#143d32",
+      "#fff5ca",
+      "#dffa95",
+      "#ffd456"
+    ],
+    "profile": {
+      "gardens": [
+        [
+          "苔藓小屋",
+          [
+            0,
+            1,
+            2
+          ],
+          7,
+          18
+        ],
+        [
+          "风铃溪谷",
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          7,
+          21
+        ],
+        [
+          "野餐草垫",
+          [
+            0,
+            3,
+            4,
+            2
+          ],
+          7,
+          23
+        ],
+        [
+          "山间花路",
+          [
+            2,
+            5,
+            4,
+            1
+          ],
+          7,
+          25
+        ],
+        [
+          "翡翠湖畔",
+          [
+            0,
+            1,
+            2,
+            6,
+            3
+          ],
+          8,
+          27
+        ],
+        [
+          "花火夜市",
+          [
+            4,
+            5,
+            1,
+            2,
+            3
+          ],
+          8,
+          30
+        ],
+        [
+          "蜜蜂舞会",
+          [
+            1,
+            2,
+            4,
+            0,
+            6
+          ],
+          8,
+          32
+        ],
+        [
+          "四季花田",
+          [
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          8,
+          34
+        ]
+      ]
+    },
+    "bgm": "air",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~·×’”…、。《》「」一上下与两中丰主了任优会伸低体余使侧偏允先免全共关再决准出切到制剩加动原去及取变叠可右同名后吧命和品哪四回园固图圃圆在地场型垫填多夜大失始子字季安定实宽对将小少就局屋屏山左已市帧帮幅幕度座廓延建心忙情意或所找折指按换掉排接推收放数文新旅明是景最有本朵机材束来构标格桌棋植次正此步段每比流消混渐游湖溪满演火点片玩用田画畔留的目直相种移空端第等素组终绘继续缘缩翠翡背能至舞色花苔英草荐落藓蜂蜜行补裁要角让许试详请谷象败走起路轮载边达进送透避邻部采里重野量铃间际集面风餐首高！，：；？",
+  "images": {
+    "bg": "assets/bloombg.jpg",
+    "logo": "assets/bloomlogo.png",
+    "f0": "assets/flowers-flora00.png",
+    "f1": "assets/flowers-flora01.png",
+    "f2": "assets/flowers-flora02.png",
+    "f3": "assets/flowers-flora03.png",
+    "f4": "assets/flowers-flora04.png",
+    "f5": "assets/flowers-flora05.png",
+    "f6": "assets/flowers-flora06.png",
+    "bee": "assets/flowers-flora07.png",
+    "star": "assets/elements-star.png",
+    "sprig": "assets/elements-sprig.png"
+  }
+}

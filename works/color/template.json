@@ -1,0 +1,178 @@
+{
+  "key": "color",
+  "title": "第一眼的颜色",
+  "cat": "社交测试",
+  "music": "air",
+  "intro": "接连挑出最吸引你的色组，收获一张专属配色卡。",
+  "group": 4,
+  "id": "20",
+  "chip": "色彩直觉",
+  "desc": "专属色卡",
+  "find": "配色 美感 审美 颜色 测试",
+  "base": {
+    "format": "huafang/1",
+    "key": "color",
+    "title": "第一眼的颜色",
+    "intro": "接连挑出最吸引你的色组，收获一张专属配色卡。",
+    "action": "进入试色间",
+    "palette": [
+      "#FBF8F0",
+      "#25252C",
+      "#674A59",
+      "#25252C",
+      "#FFFFFF",
+      "#FFFFFF",
+      "#28202C",
+      "#DAD3C7"
+    ],
+    "profile": {
+      "data": {
+        "kind": "color",
+        "title": "第一眼的颜色",
+        "mode": "color",
+        "colors": [
+          "#FBF8F0",
+          "#25252C",
+          "#674A59",
+          "#25252C",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#28202C",
+          "#DAD3C7"
+        ],
+        "axes": [
+          "暖色",
+          "冷色",
+          "中性"
+        ],
+        "units": 0,
+        "questions": [
+          [
+            "想用哪组颜色画清晨？",
+            "FF766C,FFA34F,FFD49D",
+            "6192D0,5FBDDA,90EDE6",
+            "89776B,B39F85,E2D7C0"
+          ],
+          [
+            "给自己的书桌选一组",
+            "F66A45,E8955E,E8BA7D",
+            "325AA8,6897D1,8BC7D2",
+            "72695C,ACA99D,D7D0BA"
+          ],
+          [
+            "给夏天的汽水加点颜色",
+            "F24662,FF9842,FFE551",
+            "177389,29BAB6,9DE9D2",
+            "877E6C,BDB196,E3DACA"
+          ],
+          [
+            "给一束花选包装纸",
+            "9D3348,DE644D,EBA859",
+            "206679,5EAFAA,ACDAD1",
+            "554D42,9C8675,DECFB4"
+          ],
+          [
+            "哪一组适合周末的衣柜？",
+            "AC2846,E8504D,F5A37D",
+            "465393,6F83BE,A5C0EC",
+            "544940,938071,D2BFAA"
+          ],
+          [
+            "为睡前的灯留一抹色",
+            "D35955,F2816F,FFBC86",
+            "3C498D,546AC4,86B1E1",
+            "5F564C,8B7E70,CEC2AA"
+          ],
+          [
+            "哪一组最像你的歌单？",
+            "DA4659,F99442,FADD78",
+            "2E5984,347A9D,65BED1",
+            "797976,ADAAA1,DEDBD4"
+          ],
+          [
+            "想住在哪一种傍晚里？",
+            "B14136,E87750,F8BE6D",
+            "283D7F,426FA4,7BAEDE",
+            "584F4A,9C8774,D0B697"
+          ],
+          [
+            "挑一组当作今天的签名",
+            "E13E52,FF8B4B,FFCA62",
+            "3152A9,597FD2,73D4CC",
+            "76685A,A5917F,DACDBD"
+          ]
+        ],
+        "results": [
+          [
+            "晚霞杏子",
+            "偏爱明亮的暖色",
+            "你的选择里，橙、红和明黄出现得最多。",
+            "选一个暖色小物，给今天的桌面点亮一角。"
+          ],
+          [
+            "雨后海盐",
+            "偏爱清凉的冷色",
+            "你多次选中蓝绿，像把微风带回了房间。",
+            "试试深蓝打底，再留一小块薄荷绿。"
+          ],
+          [
+            "燕麦拿铁",
+            "偏爱安静的中性色",
+            "你常会停在灰、褐和米色组成的画面前。",
+            "用深浅不同的同类色叠一套日常穿搭。"
+          ],
+          [
+            "四季调色师",
+            "几组颜色都能打动你",
+            "你的色彩偏好分布很接近，适合换着玩。",
+            "从下方色带挑一深一浅，试着配在一起。"
+          ]
+        ],
+        "english": "COLOUR DIARY",
+        "token": "试色纸",
+        "teaser": "听凭直觉选九次，带走自己的色号。",
+        "frames": "302112303",
+        "cert": "私人色谱",
+        "hint": "橙花香 雨水蓝 砂岩色"
+      }
+    },
+    "bgm": "air",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~×’”…、。《》「」一七三上下不与个中为主么乐九也书了二于云五亮人什仅今从以们件价任份优会伸位低住体作你使供依侧便保偏停傍像先光免入全共册再写决冷准凉几凭出函分切列创到制前加动包单占卡厅原去及取变叠只可号各合同名后含听周命和哪四回图圆在地场块型填复夏多天失奇套好始娱子字存季它安完定实宽对导将小就屏展属岩己已币布师带帧席常幅幕并序底度座廓延建开当彩很得微心念怎性情想意成我或截房所才打把折抹择拿指按挑换掉排接推搭支收改放数文新方日时明是显晚晨景暖最月有末本机杏材束构枚果染柜标栏样格案桌概橙橱次歌正此段每比水汽没流浅测海深混清渐渲满灯灰点照燕爱片版物玩现理生用由画留的盐目直看真眼着睡砂确示票离私种移空穿端第等答签米类素红约纪纸线组细终结绘给继续维绿缘缩置而聊背能脸自至色花英荐荷落蓝薄行衣裁装褐要见览觉角触计认让议试话详说调谱象败走起轮软轻载边近返这进述适选透逐道避部都配里重铁间际集雨霞静面页顶项预题颜风首香高麦黄！，：；？",
+  "images": {
+    "atlas": "assets/color.jpg",
+    "tint0": "assets/tints-tint00.png",
+    "tint1": "assets/tints-tint01.png",
+    "tint2": "assets/tints-tint02.png",
+    "tint3": "assets/tints-tint03.png",
+    "tint4": "assets/tints-tint04.png",
+    "tint5": "assets/tints-tint05.png",
+    "tint6": "assets/tints-tint06.png",
+    "tint7": "assets/tints-tint07.png",
+    "tint8": "assets/tints-tint08.png",
+    "tint9": "assets/tints-tint09.png",
+    "tint10": "assets/tints-tint10.png",
+    "tint11": "assets/tints-tint11.png",
+    "tint12": "assets/tints-tint12.png",
+    "tint13": "assets/tints-tint13.png",
+    "tint14": "assets/tints-tint14.png",
+    "tint15": "assets/tints-tint15.png",
+    "tint16": "assets/tints-tint16.png",
+    "tint17": "assets/tints-tint17.png",
+    "tint18": "assets/tints-tint18.png",
+    "tint19": "assets/tints-tint19.png",
+    "tint20": "assets/tints-tint20.png",
+    "tint21": "assets/tints-tint21.png",
+    "tint22": "assets/tints-tint22.png",
+    "tint23": "assets/tints-tint23.png",
+    "tint24": "assets/tints-tint24.png",
+    "tint25": "assets/tints-tint25.png",
+    "tint26": "assets/tints-tint26.png"
+  }
+}

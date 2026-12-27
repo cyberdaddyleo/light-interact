@@ -1,0 +1,16 @@
+{
+  "appid": "testappId",
+  "projectname": "老友同频挑战",
+  "compileType": "game",
+  "setting": {
+    "urlCheck": false,
+    "es6": false,
+    "minified": false,
+    "postcss": false
+  },
+  "xBusinessConfig": {
+    "customDetailEntryButton": {
+      "enabled": true
+    }
+  }
+}

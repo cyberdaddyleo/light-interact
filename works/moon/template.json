@@ -1,0 +1,155 @@
+{
+  "key": "moon",
+  "title": "月相观测台",
+  "cat": "知识教育",
+  "music": "celestial",
+  "intro": "挪动月球看阴晴圆缺，再从地球视角猜一猜。",
+  "group": 2,
+  "id": "12",
+  "chip": "天文模拟",
+  "desc": "32 帧月相",
+  "find": "月亮 轨道 实验 科学 宇宙",
+  "base": {
+    "format": "huafang/1",
+    "key": "moon",
+    "title": "月相观测台",
+    "intro": "挪动月球看阴晴圆缺，再从地球视角猜一猜。",
+    "action": "看轨道  /  挑战月相小测",
+    "palette": [
+      "#fff7d9",
+      "#f6cc84",
+      "#b2dbff",
+      "#0a192d",
+      "#142e50"
+    ],
+    "profile": {
+      "names": [
+        "新月",
+        "蛾眉月",
+        "上弦月",
+        "盈凸月",
+        "满月",
+        "亏凸月",
+        "下弦月",
+        "残月"
+      ],
+      "notes": [
+        [
+          "月球在太阳的方向附近。",
+          "向着地球的一面几乎不被太阳照亮。"
+        ],
+        [
+          "日落后不久，向西边看。",
+          "细细的新月牙，会一天天变宽。"
+        ],
+        [
+          "走过月相周期的四分之一。",
+          "从地球看，恰好半个月面明亮。"
+        ],
+        [
+          "明暗交界线越过了中央。",
+          "亮面大于一半，还在渐渐扩大。"
+        ],
+        [
+          "月球与太阳分居地球两侧。",
+          "朝向地球的半球几乎全部明亮。"
+        ],
+        [
+          "满月刚过，亮面开始缩小。",
+          "同样是凸月，亮的一侧已经换了。"
+        ],
+        [
+          "月相周期已过四分之三。",
+          "明暗又各半，亮侧与上弦月相反。"
+        ],
+        [
+          "天亮前的东方可以找到它。",
+          "月牙渐瘦，即将回到新月。"
+        ]
+      ],
+      "tasks": [
+        [
+          4,
+          1,
+          "亮面最多的是哪一相？",
+          "满月时，我们看见的几乎都是昼面。"
+        ],
+        [
+          2,
+          4,
+          "新月之后，第一次亮一半。",
+          "上弦月正好处在新月和满月之间。"
+        ],
+        [
+          7,
+          0,
+          "下弦之后，新月之前。",
+          "残月越来越细，接下来就是新月。"
+        ],
+        [
+          3,
+          5,
+          "亮面超过一半，还在增加。",
+          "从上弦走向满月，中间是盈凸月。"
+        ],
+        [
+          6,
+          4,
+          "朔望月走过了四分之三。",
+          "下弦月的亮面朝向与上弦月相反。"
+        ],
+        [
+          0,
+          7,
+          "月球向阳的一面背向地球。",
+          "新月时，月球的亮面几乎全在背面。"
+        ]
+      ],
+      "first": 3
+    },
+    "bgm": "celestial",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~·×’”…、。《》「」一三上下不与东两个中为主久之乎了于亏交亮从以们任优会伸位低体何你佳使例侧俯偏停先光免全八共再决准几凸出分切刚到制前加动匀化北半即原又及反变叠可台各同后向周命和哪四回图圆在地场坐型填增处多大天太央失好始子字学它安定实宽察对将小就居屏已帧常幅幕平应度廓延建开弦录心忽恰情意我战所扩找折指按挑换掉排接推提放教文料新方旋日时明是昼景暂暗最月有朔望朝期未本机材来极构查标样格案桌次正此残段每比流测混渐满演点照片牙球用画界留略瘦的盈直相眉看着确示离移空端第等答素约线细终经绘缘缩置背自至色英荐落蛾行被裁西要见观视角让记试详说象败资走超越距轨转轮载边过近还选透速遍道避部都里重间阳附际随集面题食首高龄！，：；？",
+  "images": {
+    "bg": "assets/observatory.jpg",
+    "m0": "assets/moon-moon00.png",
+    "m1": "assets/moon-moon01.png",
+    "m2": "assets/moon-moon02.png",
+    "m3": "assets/moon-moon03.png",
+    "m4": "assets/moon-moon04.png",
+    "m5": "assets/moon-moon05.png",
+    "m6": "assets/moon-moon06.png",
+    "m7": "assets/moon-moon07.png",
+    "m8": "assets/moon-moon08.png",
+    "m9": "assets/moon-moon09.png",
+    "m10": "assets/moon-moon10.png",
+    "m11": "assets/moon-moon11.png",
+    "m12": "assets/moon-moon12.png",
+    "m13": "assets/moon-moon13.png",
+    "m14": "assets/moon-moon14.png",
+    "m15": "assets/moon-moon15.png",
+    "m16": "assets/moon-moon16.png",
+    "m17": "assets/moon-moon17.png",
+    "m18": "assets/moon-moon18.png",
+    "m19": "assets/moon-moon19.png",
+    "m20": "assets/moon-moon20.png",
+    "m21": "assets/moon-moon21.png",
+    "m22": "assets/moon-moon22.png",
+    "m23": "assets/moon-moon23.png",
+    "m24": "assets/moon-moon24.png",
+    "m25": "assets/moon-moon25.png",
+    "m26": "assets/moon-moon26.png",
+    "m27": "assets/moon-moon27.png",
+    "m28": "assets/moon-moon28.png",
+    "m29": "assets/moon-moon29.png",
+    "m30": "assets/moon-moon30.png",
+    "m31": "assets/moon-moon31.png",
+    "earth": "assets/moon-earth.png"
+  }
+}

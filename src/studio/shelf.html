@@ -1,0 +1,43 @@
+<main class="wrap" id="shelf">
+  <header class="mast">
+    <h1><button type="button" data-about aria-label="@@NAME@@" aria-haspopup="dialog" title="关于工作台"><img class="robotMark" alt="">@@WORDMARK@@</button></h1>
+    <nav class="navlinks" aria-label="创作工具">
+     <button id="draftList">@folder@我的草稿<span id="draftCount" hidden></span></button>
+     <button id="importLink">@up@导入草稿</button>
+     <button id="boothLink">@cube@三维手办馆</button>
+     <button id="aboutLink" data-about aria-haspopup="dialog">@about@<span>关于</span></button>
+    </nav>
+    <div class="tools">
+      <label class="lookup">
+        <svg class="ico"><use href="#i-search"/></svg>
+        <input id="q" type="search" enterkeyhint="search" placeholder="搜作品或玩法" aria-label="搜作品或玩法" autocomplete="off" maxlength="60">
+      </label>
+      <button class="favview chip" id="favorites" aria-pressed="false"><svg class="ico"><use href="#i-heart"/></svg>收藏<span id="count">0</span></button><button id="help" class="round" aria-label="使用指南" title="使用指南">@help@</button>
+    </div>
+  </header>
+  <section id="feature" class="feature">
+    <img alt="" width="1774" height="887" decoding="async">
+    <div class="shimmer"></div>
+    <div class="splash">
+      <div class="eyebrow"><svg class="ico"><use href="#i-paw"/></svg>本期精选<i></i>12 关</div>
+      <h2>猫猫连连看</h2>
+      <p>连起猫咪，解锁四座花园，<br>集齐 12 张猫咪名片。</p>
+      <div class="heroActions"><button class="primary" id="featured"><svg class="ico"><use href="#i-play"/></svg>开始闯关</button><button class="primary heroPen" id="featureEdit">@pen@改这款</button></div>
+    </div>
+  </section>
+  <div class="bar">
+    <nav aria-label="选择分类" id="groups"></nav>
+    <button id="mix" class="shuffle"><svg class="ico"><use href="#i-dice"/></svg>随机玩一款</button>
+  </div>
+  <div id="status" class="status" aria-live="polite" hidden><span></span><button class="reset">查看全部</button></div>
+  <div id="grid" class="grid"></div>
+  <section id="none" class="none" hidden>
+    <img class="robotMark" alt="" width="72" height="72">
+    <h3></h3><p></p><button class="chip reset">返回全部作品</button>
+  </section>
+  <footer class="studioFooter">
+    <button class="developer" data-about aria-haspopup="dialog">@person@<span>开发者</span><strong>@@DEVELOPER@@</strong></button>
+    <span class="licenseContact">@mail@<span>商用许可授权</span><a href="mailto:@@EMAIL@@">@@EMAIL@@</a></span>
+    <button class="moreAbout" data-about aria-haspopup="dialog">关于工作台@right@</button>
+  </footer>
+</main>

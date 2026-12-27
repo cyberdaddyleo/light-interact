@@ -1,0 +1,110 @@
+{
+  "key": "fraction",
+  "title": "披萨分数课",
+  "cat": "知识教育",
+  "music": "izakaya",
+  "intro": "切开圆饼，动手拼出等值分数，挑战餐厅订单。",
+  "group": 2,
+  "id": "10",
+  "chip": "数学互动",
+  "desc": "12 道订单",
+  "find": "分数 等值 比较 数学 披萨",
+  "base": {
+    "format": "huafang/1",
+    "key": "fraction",
+    "title": "披萨分数课",
+    "intro": "切开圆饼，动手拼出等值分数，挑战餐厅订单。",
+    "action": "去餐厅接单",
+    "palette": [
+      "#fff6dc",
+      "#60291a",
+      "#ac311b",
+      "#1b6852",
+      "#ffc05d"
+    ],
+    "profile": {
+      "orders": [
+        [
+          1,
+          2,
+          8
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          3,
+          5,
+          10
+        ],
+        [
+          1,
+          6,
+          12
+        ],
+        [
+          3,
+          4,
+          12
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          5,
+          6,
+          12
+        ]
+      ]
+    },
+    "bgm": "izakaya",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~×’”…−、。《》「」一下不与业两中主之乘了二些交以任份优伸似低体使侧值偏先免全共再决准减几出分切判制加动单厅原厨去叉及变叠可号同后命和哪四回图圆在地场型填多够大失始子字安完定实客宽对将小就屏师帧幅幕度廓延建开张得心总情意成我或所折披指按换掉排接推提放数文断新方明是景有本机材束构标样格桌次正此段母每比法流混渐满点片用由画留的直相看着示移空端笔等素约终结绘给缘缩背自至色英荐营萨落行裁要角订让试详请课象败越轮载较边过近还送选透通避部里重际除集需面顾餐饼首高！，：；？",
+  "images": {
+    "bg": "assets/pizzeria.jpg",
+    "slice0": "assets/pie-slice00.png",
+    "slice2": "assets/pie-slice02.png",
+    "slice3": "assets/pie-slice03.png",
+    "slice4": "assets/pie-slice04.png",
+    "slice5": "assets/pie-slice05.png",
+    "slice6": "assets/pie-slice06.png",
+    "slice8": "assets/pie-slice08.png",
+    "slice10": "assets/pie-slice10.png",
+    "slice12": "assets/pie-slice12.png"
+  }
+}

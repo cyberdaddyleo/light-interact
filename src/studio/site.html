@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light"><meta name="referrer" content="no-referrer">
+<meta name="application-name" content="@@NAME@@"><meta name="author" content="@@DEVELOPER@@">
+<title>@@NAME@@ · 30 款边玩边改</title>
+<link rel="icon" type="image/png" href="@@FAVICON@@">
+@@EXTERNAL@@
+<style>@@CSS@@</style></head>
+<body>
+@@SYMBOLS@@
+@@SHELF@@
+<div id="boot"><span class="spinner"></span><span id="bootTip">正在打开@@NAME@@…</span></div>
+<noscript>请将文件保存在电脑上，用启用 JavaScript 的浏览器打开。</noscript>
+<section id="room" hidden aria-label="@@NAME@@">
+ <div class="studio">
+  <header id="toolbar">
+   <button class="brand editing" aria-label="@@NAME@@，返回作品库" title="返回作品库" id="homeLogo"><img class="robotMark" alt="">@@WORDMARK@@</button>
+   <button id="toHome" aria-label="作品库" title="返回作品库">@back@<span>作品库</span></button>
+   <button id="projectName" title="修改作品名称"><b></b>@pen@</button>
+   <div id="operations">
+    <small id="saved" class="editing"></small>
+    <button id="undo" class="round editing" title="撤销" aria-label="撤销">@undo@</button>
+    <button id="redo" class="round editing" title="重做" aria-label="重做">@redo@</button>
+    <button id="saveDraft" class="btn line editing" title="下载草稿到电脑" aria-label="保存草稿">@disk@<span>保存草稿</span></button>
+    <button id="export" class="btn green editing" title="导出作品">@export@<span>导出作品</span></button>
+    <button id="editWork" class="btn green playing">@pen@<span>改这款</span></button>
+   </div>
+  </header>
+  <div id="workspace">
+   <nav id="rail" class="editing" aria-label="编辑工具"></nav>
+   <section id="stage" aria-label="交互预览">
+    <div class="modeSwitch">
+     <button id="feed" aria-pressed="true">推荐流</button><button id="detail" aria-pressed="false">详情页</button>
+    </div>
+    <div id="slot">
+     <div id="holder">
+      <canvas id="game" width="540" height="960" aria-label="点击画面体验作品"></canvas>
+      <div id="mask" hidden></div>
+      <div id="loading"><span class="spinner"></span><span id="loadingText">准备画面…</span></div>
+     </div>
+    </div>
+    <div id="pad">
+     <button id="expand" class="editing" aria-label="放大试玩" title="放大试玩">@try@<span>放大试玩</span></button>
+     <button id="shot" class="playing" title="保存画面">@camera@<span>存画面</span></button>
+     <button id="again" title="重新开始" aria-label="重来">@retry@<span>重来</span></button>
+     <button id="mute" aria-label="静音" title="静音">@loud@</button>
+    </div>
+   </section>
+   <section id="inspector" class="editing">
+    <div id="panel"></div>
+    <div id="panelFoot">
+     <button class="btn line" id="reset">@retry@<span>还原本页</span></button>
+     <button class="btn green" id="apply">@try@<span>应用并试玩</span></button>
+    </div>
+   </section>
+  </div>
+ </div>
+</section>
+<dialog id="pop" aria-labelledby="popTitle">
+ <header><h3 id="popTitle"></h3><button class="round" id="popX" aria-label="关闭窗口">@close@</button></header>
+ <section id="popContent"></section>
+ <div id="popAlert" hidden role="alert"></div>
+</dialog>
+<dialog id="booth" aria-label="三维手办馆"><div id="modelLoading"><div class="spinner"></div>正在布置手办馆…<button id="leaveModel" class="btn line">返回</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+@@LIB@@
+</body></html>

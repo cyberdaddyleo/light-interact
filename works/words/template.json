@@ -1,0 +1,279 @@
+{
+  "key": "words",
+  "title": "单词小花园",
+  "cat": "知识教育",
+  "music": "air",
+  "intro": "读图选词，答对题就能亲手种下一座小花园。",
+  "group": 2,
+  "id": "11",
+  "chip": "看图填词",
+  "desc": "24 个单词",
+  "find": "英语 英文 错题 种花",
+  "base": {
+    "format": "huafang/1",
+    "key": "words",
+    "title": "单词小花园",
+    "intro": "读图选词，答对题就能亲手种下一座小花园。",
+    "action": "开始种花",
+    "palette": [
+      "#205d45",
+      "#203a37",
+      "#fff9e4",
+      "#80b85c",
+      "#ffc858"
+    ],
+    "profile": {
+      "pictures": [
+        [
+          [
+            "rabbit",
+            "兔子",
+            0.288,
+            0.447,
+            0.146,
+            "The ___ is watering a plant.",
+            "兔子正在给植物浇水。"
+          ],
+          [
+            "bee",
+            "蜜蜂",
+            0.573,
+            0.289,
+            0.071,
+            "A ___ is flying by the flower.",
+            "一只蜜蜂从花旁飞过。"
+          ],
+          [
+            "leaf",
+            "叶子",
+            0.864,
+            0.534,
+            0.083,
+            "This ___ is green.",
+            "这片叶子是绿色的。"
+          ],
+          [
+            "butterfly",
+            "蝴蝶",
+            0.681,
+            0.128,
+            0.103,
+            "Look at the orange ___!",
+            "看那只橘色的蝴蝶！"
+          ],
+          [
+            "sunflower",
+            "向日葵",
+            0.244,
+            0.117,
+            0.125,
+            "The ___ has yellow petals.",
+            "这朵向日葵有黄色的花瓣。"
+          ],
+          [
+            "flower",
+            "花",
+            0.718,
+            0.405,
+            0.124,
+            "Here is a pink ___.",
+            "这里有一朵粉色的花。"
+          ]
+        ],
+        [
+          [
+            "apple",
+            "苹果",
+            0.332,
+            0.618,
+            0.065,
+            "There is a red ___ in the bowl.",
+            "碗里有一个红苹果。"
+          ],
+          [
+            "bread",
+            "面包",
+            0.895,
+            0.665,
+            0.094,
+            "He cuts a slice of ___.",
+            "他切下一片面包。"
+          ],
+          [
+            "mug",
+            "大口杯",
+            0.27,
+            0.789,
+            0.109,
+            "Milk is in the blue ___.",
+            "牛奶装在蓝色杯子里。"
+          ],
+          [
+            "spoon",
+            "勺子",
+            0.461,
+            0.859,
+            0.072,
+            "You can stir with a ___.",
+            "你可以用勺子搅拌。"
+          ],
+          [
+            "cheese",
+            "奶酪",
+            0.677,
+            0.757,
+            0.09,
+            "The ___ is yellow.",
+            "这块奶酪是黄色的。"
+          ],
+          [
+            "hedgehog",
+            "刺猬",
+            0.618,
+            0.342,
+            0.155,
+            "The ___ made us breakfast.",
+            "小刺猬给我们做了早餐。"
+          ]
+        ],
+        [
+          [
+            "umbrella",
+            "雨伞",
+            0.325,
+            0.292,
+            0.14,
+            "My ___ keeps me dry.",
+            "我的雨伞帮我挡雨。"
+          ],
+          [
+            "duck",
+            "鸭子",
+            0.51,
+            0.508,
+            0.108,
+            "The yellow ___ is smiling.",
+            "小黄鸭笑了。"
+          ],
+          [
+            "boots",
+            "靴子",
+            0.58,
+            0.769,
+            0.098,
+            "My red ___ are wet.",
+            "我的红靴子湿了。"
+          ],
+          [
+            "cloud",
+            "云",
+            0.789,
+            0.185,
+            0.091,
+            "Rain falls from a ___.",
+            "雨从云里落下。"
+          ],
+          [
+            "rainbow",
+            "彩虹",
+            0.48,
+            0.045,
+            0.066,
+            "I see a colorful ___.",
+            "我看见一道彩虹。"
+          ],
+          [
+            "puddle",
+            "水洼",
+            0.349,
+            0.881,
+            0.103,
+            "Splash! I jumped in a ___.",
+            "啪嗒！我跳进了水洼。"
+          ]
+        ],
+        [
+          [
+            "moon",
+            "月亮",
+            0.866,
+            0.132,
+            0.103,
+            "The ___ shines at night.",
+            "月亮在夜里发光。"
+          ],
+          [
+            "star",
+            "星星",
+            0.513,
+            0.117,
+            0.052,
+            "I see a bright ___.",
+            "我看见一颗明亮的星星。"
+          ],
+          [
+            "owl",
+            "猫头鹰",
+            0.152,
+            0.082,
+            0.067,
+            "An ___ sits in the tree.",
+            "猫头鹰坐在树上。"
+          ],
+          [
+            "telescope",
+            "望远镜",
+            0.551,
+            0.331,
+            0.12,
+            "I look through my ___.",
+            "我透过望远镜看。"
+          ],
+          [
+            "lantern",
+            "提灯",
+            0.865,
+            0.65,
+            0.089,
+            "A ___ lights up the page.",
+            "一盏提灯照亮了书页。"
+          ],
+          [
+            "book",
+            "书",
+            0.494,
+            0.809,
+            0.13,
+            "This ___ is about plants.",
+            "这本书讲的是植物。"
+          ]
+        ]
+      ],
+      "places": [
+        "清晨的花圃",
+        "刺猬的厨房",
+        "小鸭的雨天",
+        "星光下的书"
+      ]
+    },
+    "bgm": "air",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~·×’”…、。《》「」一上下与个中为主义习书了事云亮从他以们任优会伞伸位低住体你使例侧偏做先光免兔全共再决准分切初制刺加动勺包半单原厨及发变叠口句只可叶号同后向命和哪啦啪嗒园图圃圆圈在地场坐块型填复夜大天失头奶始子字安完定实宽对将小就屏带帧帮幅幕度廓延建开彩径待心情意我房所打折拌指按挡换掉排接推提插搅收放故文新旁日早时明星是晨景月有望本朵机材杯构果标树格桌植橘次正此段每比水洼流浇混清渐湿满灯点照片牛物猫猬瓣用画留白的盆盏直相看碗示种移空端笑第等答粉素红练组终绘给继续绿缘缩置背能至色花英苹荐落葵蓝虹蜂蜜蝴蝶行裁装要见角让记讲词译试详读象败起跳轮载边过这进远选透道避那酪里重错镜问际集雨需面靴页颗题飞餐首高鸭鹰黄齐！，：；？",
+  "images": {
+    "book": "assets/school.jpg",
+    "fl0": "assets/flowers-flora00.png",
+    "fl1": "assets/flowers-flora01.png",
+    "fl2": "assets/flowers-flora02.png",
+    "fl3": "assets/flowers-flora03.png",
+    "fl4": "assets/flowers-flora04.png",
+    "fl5": "assets/flowers-flora05.png",
+    "fl6": "assets/flowers-flora06.png",
+    "pot": "assets/flowers-flora08.png"
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>三维手办馆 · 猫猫连连看</title>
+<style>@@STYLES@@</style>
+</head><body>
+<header>
+ <div class="brand"><img src="@@ROBOT@@" alt=""><div><h1>三维手办馆</h1><p>猫猫连连看　 /　 三维角色图鉴</p></div></div>
+ <div class="top">
+  <button id="music" class="ghost" aria-pressed="false"><span class="note" aria-hidden="true">♫</span><span id="sound">音乐关</span></button>
+  <button id="photo" class="secondary" disabled>存透明图</button><button id="model" class="primary">下载 GLB</button>
+ </div>
+</header>
+<main>
+ <section class="showcase">
+  <div class="stage" id="stage">
+   <div class="scenery"><img alt="" id="garden"><div></div></div>
+   <div class="decorations" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+   <div class="status"><span id="tag"></span><span id="live">准备模型</span></div>
+   <div id="shadow"></div>
+   <img id="cover" alt="Blender 角色渲染预览">
+   <div id="view" tabindex="0" aria-label="三维模型。拖动或按方向键转动，双指或加减键缩放，空格键暂停。"></div>
+   <div class="pager"><button id="before" aria-label="上一个角色">‹</button><button id="after" aria-label="下一个角色">›</button></div>
+   <div class="lower">
+    <div class="lens"><button class="compact" id="minus" aria-label="缩小">−</button><button id="home" title="回到正面并恢复原始大小">回正</button><button class="compact" id="plus" aria-label="放大">＋</button></div>
+    <span id="instruction">拖动旋转　·　滚轮缩放</span>
+    <button id="orbit" class="orbit" aria-pressed="false">自动旋转</button>
+   </div>
+  </div>
+  <div class="panel">
+    <div class="eyebrow"><span id="id"></span><i></i><span id="role"></span></div>
+    <h2 id="name"></h2>
+    <blockquote id="line"></blockquote>
+    <div class="object">随身物　<strong id="treasure"></strong></div>
+    <div class="option">
+     <h3>材质观察</h3>
+     <div class="segments">
+      <button data-mat="0" aria-pressed="true"><i></i>原色</button>
+      <button data-mat="1" aria-pressed="false"><i></i>素模</button>
+      <button data-mat="2" aria-pressed="false"><i></i>法线</button>
+     </div>
+     <p id="guide">查看原本的花纹、配件颜色和材质高光。</p>
+    </div>
+    <div class="option playback">
+     <div class="sectiontitle"><h3>动作循环</h3><span id="length">4.0 秒</span></div>
+     <div class="transport">
+      <button id="play" aria-label="暂停动画">暂停</button>
+      <input type="range" id="time" min="0" max="4000" step="10" value="0" aria-label="动画时间">
+      <output id="value">0.0 s</output>
+     </div>
+    </div>
+    <div class="info">
+     <span><b id="triangles"></b>三角面</span><span><b id="materials"></b>材质</span><span><b id="tracks"></b>动画轨道</span>
+    </div>
+  </div>
+ </section>
+ <section id="cast">
+  <div class="line"><h3>花房里的十二位住客</h3><span>还有一座特别版转台</span></div>
+  <div id="rail" aria-label="切换模型"></div>
+ </section>
+ <footer>
+  <span>下载保留原始模型和动画。透明 PNG 按当前角度和材质保存，自动缩小过近的镜头。</span>
+  <details>
+   <summary>查看提示</summary>
+   <p>在模型上左右拖动可以转到背面，上下拖动可以改变视角。点「回正」会回到初始帧和正面。花房摆件的动画自带一整圈旋转，想看固定角度时请先暂停。</p>
+   <p>按方向键调整镜头，按空格暂停或继续。手机可以双指缩放。点「自动旋转」可让相机慢慢绕行，拖动后停止。点击音乐按钮后再切换小猫，可以听到它们的叫声。</p>
+   <p>展厅优先使用 WebGL 2 显示。缺少硬件支持时尝试软件绘制，低性能设备的转动可能较慢。角色和配乐已包含在文件内。所有改动仅作用于预览。GLB 保留模型和动画，不含展厅的光照、配乐和背景。</p>
+   <p>场景读取与动画处理使用 Three.js。MIT 许可随此网页保留。</p>
+  </details>
+ </footer>
+</main>
+<div id="toast" role="status" hidden></div>
+@@DATA@@
+<script id="three-license" type="text/plain">@@LICENSE@@</script>
+<script id="runtime">@@PROGRAM@@</script>
+</body></html>

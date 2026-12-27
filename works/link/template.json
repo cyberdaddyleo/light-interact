@@ -1,0 +1,242 @@
+{
+  "key": "link",
+  "title": "猫猫连连看",
+  "cat": "娱乐互动",
+  "music": "garden",
+  "intro": "沿着花房里的小路连起猫咪，一笔最多转两个弯。",
+  "group": 0,
+  "id": "01",
+  "chip": "连线消除",
+  "desc": "12 关",
+  "find": "可爱 小猫 猫咪 花园 相册 集卡 益智 萌宠 解压",
+  "base": {
+    "format": "huafang/1",
+    "key": "link",
+    "title": "猫猫连连看",
+    "intro": "沿着花房里的小路连起猫咪，一笔最多转两个弯。",
+    "action": "开始闯关",
+    "palette": [
+      "#fff6d0",
+      "#622618",
+      "#fff7d9",
+      "#602419"
+    ],
+    "profile": {
+      "names": [
+        "芒果",
+        "枫糖",
+        "胡椒",
+        "糯米",
+        "奶盖",
+        "可可",
+        "袜子",
+        "豆腐",
+        "蓝铃",
+        "曲奇",
+        "薄荷",
+        "樱桃"
+      ],
+      "profiles": [
+        [
+          "开门小掌柜",
+          "把天边的朝霞卷成线团，留到阴天给你。",
+          "珊瑚线团"
+        ],
+        [
+          "锦鲤观察员",
+          "今天数了八次鱼，每次数到七就睡着了。",
+          "湖蓝小鱼"
+        ],
+        [
+          "夜班点灯师",
+          "白天藏在花盆后，晚上替路灯数星星。",
+          "金色星枕"
+        ],
+        [
+          "铃兰园丁",
+          "它给每朵花都起了名字，包括你的那一朵。",
+          "小雏菊"
+        ],
+        [
+          "午睡发起人",
+          "晒过太阳的小鱼枕，刚好分你一半。",
+          "湖蓝小鱼"
+        ],
+        [
+          "水边编织家",
+          "织了一条围巾，悄悄量过你的脖子。",
+          "晴空线团"
+        ],
+        [
+          "果园巡逻员",
+          "每次巡逻都叼回一朵白花，藏在门口。",
+          "小雏菊"
+        ],
+        [
+          "钓鱼见习生",
+          "它把小鱼藏进篮子，自己钻进了空盒子。",
+          "湖蓝小鱼"
+        ],
+        [
+          "花店小信使",
+          "听见风铃响三声，你的花就送到了。",
+          "小雏菊"
+        ],
+        [
+          "黄昏魔术师",
+          "把最后一束阳光藏进星星，再假装没看见。",
+          "金色星枕"
+        ],
+        [
+          "摩天轮领航员",
+          "每转一圈，就在星星上记下一个新愿望。",
+          "金色星枕"
+        ],
+        [
+          "花房收藏家",
+          "跑遍十二座小花园，最喜欢的还是你家。",
+          "樱桃线团"
+        ]
+      ],
+      "levels": [
+        [
+          "晨光花房",
+          0,
+          8
+        ],
+        [
+          "蔷薇窗边",
+          0,
+          9
+        ],
+        [
+          "风铃茶座",
+          1,
+          8
+        ],
+        [
+          "铃兰小径",
+          2,
+          9
+        ],
+        [
+          "木槿秋千",
+          3,
+          9
+        ],
+        [
+          "猫爪喷泉",
+          4,
+          9
+        ],
+        [
+          "蜜桃温室",
+          1,
+          10
+        ],
+        [
+          "薄荷露台",
+          2,
+          10
+        ],
+        [
+          "樱桃小径",
+          3,
+          10
+        ],
+        [
+          "风车庭院",
+          4,
+          10
+        ],
+        [
+          "向阳花海",
+          5,
+          10
+        ],
+        [
+          "落日花园",
+          6,
+          10
+        ]
+      ]
+    },
+    "bgm": "garden",
+    "volume": 26,
+    "effects": 63,
+    "layers": {},
+    "hits": {},
+    "sticker": null,
+    "logoFile": false
+  },
+  "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~°·×’“”…、。《》「」一丁七三上下不与两个中为主举么也习了事二交亮人什今仍从以件任优伙会伴伸位低体作你使依侧保信借假偏做停允先光免入全八兰共关内册再写决准出分切列刚初到制刻前加动包十千午半单卡卷压原去及双发取受变叠口只可台右叼同名后向听员命和咪响哪啦喜喷四回团园围图圆圈在地场坐型填声备外多夜大天太失头奇奶好始子字学它安完定实室家宽察对将小就尾局层屏巡左己已巾师帧帮幅幕平应店度座庭廓延建开张弯当影径待心念恰悄情意愿成或房所找把折拐拖拢括指按换据掉掌排接控推提摆摩收放故教数整文新旋无日时明昏星是显晒晚晨景晴暂曲替最有望朝木未本术朵机材束条来构枕果枫柜查标格桃桌棋椒槿横樱次欢正此段每比水没沿泉流浮海消混渐温游湖滑满漂灯点照爪片牌物猫玩珊班瑚瓣生用由画留白的盆盒盖盘直相看真眼着睛睡码示福秋种移穷空窗竖章端第等算箭篮米类糖糯素纪纸线织终经绑结绘给继绪续维编缘缩置背胡能脖腐自至航色芒花英茶荐荷菊落蓝蔷薄薇藏蜜行表袜裁装要见观视角解触让记许试该详豆象败贴费赏起跑路身车转轮轻载辑边过返还这进连送逆选透通逻遇遍避那邻部都里重量金针钉钓钮钻铃铆锦门闯间阳阴阻际院除随集雏需霞露靠面领题风首高魔鱼鲤黄！，：；？",
+  "images": {
+    "bg": "assets/garden.jpg",
+    "logo": "assets/kittytitle.png",
+    "lily": "assets/lily.jpg",
+    "fruit": "assets/fruit.jpg",
+    "dusk": "assets/dusk.jpg",
+    "jade": "assets/elements-jade.png",
+    "cherry": "assets/elements-cherry.png",
+    "token": "assets/elements-token.png",
+    "paw": "assets/elements-paw.png",
+    "star": "assets/elements-star.png",
+    "lacquer": "assets/elements-lacquer.png",
+    "sprig": "assets/elements-sprig.png",
+    "heart": "assets/elements-heart.png",
+    "pal0": "assets/pals-pal00.png",
+    "pal1": "assets/pals-pal01.png",
+    "pal2": "assets/pals-pal02.png",
+    "pal3": "assets/pals-pal03.png",
+    "pal4": "assets/pals-pal04.png",
+    "pal5": "assets/pals-pal05.png",
+    "pal6": "assets/pals-pal06.png",
+    "pal7": "assets/pals-pal07.png",
+    "pal8": "assets/pals-pal08.png",
+    "pal9": "assets/pals-pal09.png",
+    "pal10": "assets/pals-pal10.png",
+    "pal11": "assets/pals-pal11.png",
+    "wave0": "assets/pals-wave00.png",
+    "wave1": "assets/pals-wave01.png",
+    "wave2": "assets/pals-wave02.png",
+    "wave3": "assets/pals-wave03.png",
+    "wave4": "assets/pals-wave04.png",
+    "wave5": "assets/pals-wave05.png",
+    "wave6": "assets/pals-wave06.png",
+    "wave7": "assets/pals-wave07.png",
+    "wave8": "assets/pals-wave08.png",
+    "wave9": "assets/pals-wave09.png",
+    "wave10": "assets/pals-wave10.png",
+    "wave11": "assets/pals-wave11.png",
+    "wink0": "assets/feline-wink00.png",
+    "wink1": "assets/feline-wink01.png",
+    "wink2": "assets/feline-wink02.png",
+    "wink3": "assets/feline-wink03.png",
+    "wink4": "assets/feline-wink04.png",
+    "wink5": "assets/feline-wink05.png",
+    "wink6": "assets/feline-wink06.png",
+    "wink7": "assets/feline-wink07.png",
+    "wink8": "assets/feline-wink08.png",
+    "wink9": "assets/feline-wink09.png",
+    "wink10": "assets/feline-wink10.png",
+    "wink11": "assets/feline-wink11.png",
+    "cat0": "assets/feline-cat00.png",
+    "cat1": "assets/feline-cat01.png",
+    "cat2": "assets/feline-cat02.png",
+    "cat3": "assets/feline-cat03.png",
+    "cat4": "assets/feline-cat04.png",
+    "cat5": "assets/feline-cat05.png",
+    "cat6": "assets/feline-cat06.png",
+    "cat7": "assets/feline-cat07.png",
+    "cat8": "assets/feline-cat08.png",
+    "cat9": "assets/feline-cat09.png",
+    "cat10": "assets/feline-cat10.png",
+    "cat11": "assets/feline-cat11.png",
+    "wheel0": "assets/wheel0.jpg",
+    "wheel1": "assets/wheel1.jpg",
+    "wheel2": "assets/wheel2.jpg",
+    "wheel3": "assets/wheel3.jpg",
+    "wheel4": "assets/wheel4.jpg",
+    "wheel5": "assets/wheel5.jpg"
+  }
+}
